@@ -1,0 +1,1 @@
+package service; import java.util.*; import model.Member; public interface MemberService{ Member login(String a,String p); void save(Member m); void update(Member m); void delete(int id); List<Member> search(String k); Member find(int id); }

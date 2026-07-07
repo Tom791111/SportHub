@@ -1,0 +1,1 @@
+package util; import model.Member; public class Session{ private static Member current; public static void login(Member m){current=m;} public static Member user(){return current;} public static boolean isAdmin(){return current!=null && "ADMIN".equalsIgnoreCase(current.getRole());} public static void logout(){current=null;} }

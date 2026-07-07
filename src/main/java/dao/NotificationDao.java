@@ -1,0 +1,1 @@
+package dao; import java.util.*; import model.Notification; public interface NotificationDao{ void add(int memberId,String title,String content); List<Notification> list(int memberId); void readAll(int memberId); }

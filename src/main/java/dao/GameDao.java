@@ -1,0 +1,1 @@
+package dao; import java.util.*; import model.*; public interface GameDao{ void save(GamePost g); void update(GamePost g); void delete(int id); List<GamePost> search(String city,String type,String level,String keyword); GamePost find(int id); void join(int gameId,int memberId,String msg); List<GameApplication> applications(int gameId); List<GamePost> myGames(int memberId); }

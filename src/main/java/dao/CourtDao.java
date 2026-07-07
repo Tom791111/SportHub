@@ -1,0 +1,1 @@
+package dao; import java.util.*; import model.Court; public interface CourtDao{ void save(Court c); void update(Court c); void delete(int id); List<Court> search(String keyword,String city,String type,String status); Court find(int id); }

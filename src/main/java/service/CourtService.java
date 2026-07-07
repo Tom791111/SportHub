@@ -1,0 +1,1 @@
+package service; import java.util.*; import model.Court; public interface CourtService{ void save(Court c); void update(Court c); void delete(int id); List<Court> search(String k,String city,String type,String status); Court find(int id); }

@@ -1,0 +1,1 @@
+package dao; import java.util.*; import model.Member; public interface MemberDao{ Member login(String a,String p); void save(Member m); void update(Member m); void delete(int id); List<Member> search(String keyword); Member find(int id); }
