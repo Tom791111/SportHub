@@ -208,7 +208,7 @@ src
 
 # 🚀 執行方式
 
-## 1️⃣ Clone 專案
+## 1️⃣專案
 
 ```bash
 git clone https://github.com/你的GitHub帳號/SportHub.git
